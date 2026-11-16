@@ -134,6 +134,7 @@ openslide
 openssh
 openvpn
 otf-font-awesome
+otf-ipaexfont
 pandoc-cli
 pavucontrol
 pcmanfm-qt
@@ -173,6 +174,7 @@ tflint
 thunderbird
 timeshift
 tree-sitter-cli
+ttf-vlgothic
 unrar
 v4l2loopback-dkms
 vdpauinfo
