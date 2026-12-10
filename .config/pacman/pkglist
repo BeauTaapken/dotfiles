@@ -24,7 +24,6 @@ docker-buildx
 docker-compose
 dotnet-runtime
 dotnet-sdk
-dotnet-sdk-9.0
 efibootmgr
 egl-wayland
 ethtool
