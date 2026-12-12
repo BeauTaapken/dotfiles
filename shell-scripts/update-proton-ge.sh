@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-second_grep="-v aarch64"
+second_grep="x86_64"
 
 while [ $# -gt 0 ]; do
   case "$1" in
@@ -20,6 +20,7 @@ rm -r /tmp/proton-ge-custom || true
 mkdir /tmp/proton-ge-custom
 cd /tmp/proton-ge-custom
 
+echo "downloading tarball"
 # download  tarball
 curl -sLOJ "$(curl -s https://api.github.com/repos/GloriousEggroll/proton-ge-custom/releases/latest | grep browser_download_url | cut -d\" -f4 | grep .tar.gz | grep $second_grep)"
 
