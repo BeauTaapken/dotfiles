@@ -67,6 +67,15 @@ hl.window_rule({
 })
 
 hl.window_rule({
+	match = {
+		class = "^(us.materialio.Materialious)$",
+	},
+	workspace = "25 silent",
+	fullscreen = true,
+})
+
+
+hl.window_rule({
 	name = "SAN notifications",
 	match = {
 		class = "^(steamachievementnotifierv.*)$",
