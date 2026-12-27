@@ -56,11 +56,13 @@ hl.bind(MAINMOD .. " + XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_
 
 -- Jellyfin Desktop specific
 --TODO: next to lines should be turned into volume up and down for jellyfin
-hl.bind(MAINMOD .. " + F20", hl.dsp.exec_cmd("~/shell-scripts/jellium-volume.sh +5%"))
-hl.bind(MAINMOD .. " + F21", hl.dsp.exec_cmd("~/shell-scripts/jellium-volume.sh -5%"))
-hl.bind(MAINMOD .. " + F22", hl.dsp.exec_cmd("playerctl -p JelliumDesktop previous"))
-hl.bind(MAINMOD .. " + F23", hl.dsp.exec_cmd("playerctl -p JelliumDesktop next"))
-hl.bind(MAINMOD .. " + F24", hl.dsp.exec_cmd("playerctl -p JelliumDesktop play-pause"))
+hl.bind(MAINMOD .. " + S + U + P", hl.dsp.exec_cmd("/home/beau/shell-scripts/jellium-volume.sh +5%"))
+hl.bind(MAINMOD .. " + S + D + O", hl.dsp.exec_cmd("$HOME/shell-scripts/jellium-volume.sh -5%"))
+-- hl.bind(MAINMOD .. " + F19", hl.dsp.exec_cmd("wpctl set-mute -p $(pgrep -f 'jellium-desktop') toggle"))
+hl.bind(MAINMOD .. " + M + U + T", hl.dsp.exec_cmd("pactl set-sink-input-mute $(pactl list sink-inputs | awk '/Sink Input #/ {sub(/#/,\"\",$3); id=$3} /media.name = \"Jellium Desktop\"/ {print id; exit}') toggle"))
+hl.bind(MAINMOD .. " + P + R + E", hl.dsp.exec_cmd("playerctl -p JelliumDesktop previous"))
+hl.bind(MAINMOD .. " + N + E + X", hl.dsp.exec_cmd("playerctl -p JelliumDesktop next"))
+hl.bind(MAINMOD .. " + P + A + U", hl.dsp.exec_cmd("playerctl -p JelliumDesktop play-pause"))
 
 --# Added this so sony headset actually works with play-pause/next/previous
 --hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl --ignore-player=firefox play-pause"), { locked = true })
