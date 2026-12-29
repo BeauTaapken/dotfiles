@@ -1,5 +1,5 @@
 hl.on("hyprland.start", function()
-	hl.exec_cmd("waybar & swaync & hypridle & awww-daemon")
+	hl.exec_cmd("swaync & hypridle & awww-daemon")
 	hl.exec_cmd("hyprpm reload -n")
 	hl.exec_cmd("wl-paste --type text --watch cliphist store")
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")

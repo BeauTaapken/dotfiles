@@ -12,6 +12,7 @@ bind
 blueman
 bluez-utils
 chromium
+chrpath
 clinfo
 cliphist
 cmake
@@ -36,6 +37,8 @@ fd
 feishin
 ffmpegthumbnailer
 firefox
+flatbuffers
+freetds
 fuse2
 gamemode
 gamescope
@@ -82,6 +85,7 @@ lib32-libpulse
 lib32-nvidia-utils
 lib32-opencl-nvidia
 libappindicator
+libfbclient
 libheif
 libpulse
 libratbag
@@ -154,6 +158,7 @@ qbittorrent
 qmk
 qpwgraph
 qrencode
+qt6-serialport
 qt6ct
 reflector
 rofi
